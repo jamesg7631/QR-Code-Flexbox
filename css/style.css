@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+:root {
+  --primary-font-color: #1f314f;
+  --secondary-font-color: #68778d;
+  --primary-background-color: #d5e1ef;
+
+  --spacing-500: 40px;
+  --spacing-300: 24px;
+  --spacing-200: 16px;
+
+  --card-width: 320px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Unsure if some of the below should be in the root?  */
+  font-size: 15px;
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  background-color: var(--primary-background-color);
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.card {
+  max-width: var(--card-width);
+  background-color: white;
+  padding: var(--spacing-300);
+  border-radius: 16px;
+}
+.card-title {
+  color: var(--primary-font-color);
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+  padding: var(--spacing-200);
+}
+
+.card-description {
+  color: var(--secondary-font-color);
+  padding: var(--spacing-200);
+}
+
+.qr-code-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.attribution {
+  /* Attribution is not currently visible and this seems wrong */
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  padding-bottom: 16px;
+}
+
+/* I could also have used another approach lets say text-preset-1 to align with figma where I specify the font-size-lineheight and font and weight together and grouped together but was not sure the best way to do that */
+/* for CSS */
